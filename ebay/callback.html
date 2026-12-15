@@ -7,6 +7,6 @@
 var p = new URLSearchParams(location.search);
 var el = document.getElementById('s');
 if (p.get('code')) { el.textContent = 'Код получен. Можно закрыть эту вкладку и вернуться в чат.'; }
-else if (p.get('error')) { el.textContent = 'eBay вернул ошибку: ' + p.get('error') + ' (' + (p.get('error_description')||'') + ')'; }
+else if (p.get('error')) { el.textContent = 'Сервис вернул ошибку: ' + p.get('error') + ' (' + (p.get('error_description')||'') + ')'; }
 else { el.textContent = 'Страница открыта без кода. Ничего страшного: вернись в чат.'; }
 </script></body></html>
