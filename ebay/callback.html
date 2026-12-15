@@ -1,0 +1,12 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<title>Можно закрывать</title></head>
+<body style="font:16px/1.5 system-ui;max-width:34rem;margin:3rem auto;padding:0 1rem">
+<h1>Готово</h1>
+<p id="s">Получение кода...</p>
+<script>
+var p = new URLSearchParams(location.search);
+var el = document.getElementById('s');
+if (p.get('code')) { el.textContent = 'Код получен. Можно закрыть эту вкладку и вернуться в чат.'; }
+else if (p.get('error')) { el.textContent = 'eBay вернул ошибку: ' + p.get('error') + ' (' + (p.get('error_description')||'') + ')'; }
+else { el.textContent = 'Страница открыта без кода. Ничего страшного: вернись в чат.'; }
+</script></body></html>
